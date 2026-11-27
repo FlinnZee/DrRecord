@@ -32,5 +32,7 @@ jobs:
         shell: pwsh
         run: |
           $files = Get-ChildItem release -Recurse -Include *.exe,*.blockmap,latest.yml | Where-Object { $_.FullName -notmatch 'win-unpacked' }
-          gh release view $env:GITHUB_REF_NAME 2>$null; if ($LASTEXITCODE -ne 0) { gh release create $env:GITHUB_REF_NAME --draft --title $env:GITHUB_REF_NAME --notes "See CHANGELOG" }
-          gh release upload $env:GITHUB_REF_NAME $files.FullName --clobber
+          $draft = gh release view $env:GITHUB_REF_NAME --json isDraft --jq .isDraft 2>$null
+          if ($LASTEXITCODE -ne 0) { gh release create $env:GITHUB_REF_NAME --draft --title $env:GITHUB_REF_NAME --notes "Draft"; $draft = "true" }
+          if ($draft -eq "true") { gh release upload $env:GITHUB_REF_NAME $files.FullName --clobber }
+          else { Write-Host "Release already published; its assets are left as they are." }
