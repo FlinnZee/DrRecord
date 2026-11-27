@@ -1,0 +1,131 @@
+/*
+ * DrRecord design tokens. Single source of truth for the UI.
+ * Rationale and usage: docs/10-DESIGN-SYSTEM.md
+ *
+ * Rules
+ *  - Dark is the default and the reference. Light is a full token swap.
+ *  - Any new colour, size or radius is added here first, then used.
+ *  - Nothing below 11px for text. Meta text never below --ink-3.
+ */
+
+:root {
+  color-scheme: dark;
+
+  /* Surfaces */
+  --void-0: #07070b;
+  --void-1: #0c0c12;
+  --void-2: #12121a;
+  --void-3: #1a1a25;
+  --void-4: #232331;
+  --line: rgb(255 255 255 / 0.07);
+  --line-strong: rgb(255 255 255 / 0.12);
+
+  /* Ink */
+  --ink-0: #f4f4fa;
+  --ink-1: #c8c8d6;
+  --ink-2: #9a9ab0;
+  --ink-3: #7a7a92;
+  --ink-on-accent: #0b0b12;
+
+  /* Accent and status */
+  --uv-400: #a58dff;
+  --uv-500: #8b6cff;
+  --uv-600: #6d4aff;
+  --rec: #ff4d5e;
+  --ok: #3ddc97;
+  --warn: #ffb547;
+
+  /* Timeline lanes (fills use dark ink) */
+  --lane-screen: #8b6cff;
+  --lane-camera: #ff6bb5;
+  --lane-voice: #3fd8c4;
+  --lane-system: #5fa8ff;
+  --lane-audio: #7ee08a;
+  --lane-zoom: #56c8ff;
+  --lane-speed: #ff9a4d;
+  --lane-note: #ffd166;
+  --lane-caption: #b6f25c;
+  --lane-cut: #ff4d5e;
+
+  /* Ring and gap: the signature focus and selection treatment */
+  --ring-width: 2px;
+  --ring-gap: 2px;
+  --ring-color: var(--uv-500);
+  --focus-ring: 0 0 0 var(--ring-gap) var(--void-1), 0 0 0 calc(var(--ring-gap) + var(--ring-width)) var(--ring-color);
+
+  /* Type */
+  --font-ui: "Inter Tight", system-ui, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+  --font-brand: "Bricolage Grotesque", var(--font-ui);
+  --fs-meta: 11px;
+  --fs-sm: 12px;
+  --fs-ui: 13px;
+  --fs-md: 14px;
+  --fs-title: 16px;
+  --fs-hero: 20px;
+  --fs-display: 28px;
+  --fw-regular: 450;
+  --fw-medium: 550;
+  --fw-strong: 650;
+
+  /* Spacing (4px grid) */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+
+  /* Radius: a container is always rounder than what it contains */
+  --r-xs: 4px;
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 14px;
+  --r-pill: 9999px;
+
+  /* Elevation */
+  --elev-rest: inset 0 1px 0 rgb(255 255 255 / 0.04);
+  --elev-float: 0 12px 32px rgb(0 0 0 / 0.45), 0 0 0 1px var(--line), inset 0 1px 0 rgb(255 255 255 / 0.06);
+
+  /* Motion */
+  --dur-fast: 120ms;
+  --dur-base: 180ms;
+  --dur-slow: 280ms;
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Layout metrics */
+  --topbar-h: 40px;
+  --rail-w: 56px;
+  --panel-w: 280px;
+  --inspector-w: 320px;
+  --timeline-h: 240px;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --void-0: #eeeef4;
+  --void-1: #f6f6fa;
+  --void-2: #ffffff;
+  --void-3: #ececf3;
+  --void-4: #ffffff;
+  --line: rgb(20 20 28 / 0.08);
+  --line-strong: rgb(20 20 28 / 0.16);
+
+  --ink-0: #14141c;
+  --ink-1: #34343f;
+  --ink-2: #5c5c6e;
+  --ink-3: #6e6e82;
+
+  --uv-400: #5b3df5;
+  --elev-float: 0 12px 32px rgb(20 20 40 / 0.16), 0 0 0 1px var(--line);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 1ms;
+    --dur-base: 1ms;
+    --dur-slow: 1ms;
+  }
+}

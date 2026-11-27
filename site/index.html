@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DrRecord: free screen recorder for Windows</title>
+<meta name="description" content="DrRecord is a free, open-source screen recorder and demo editor for Windows, with a camera that moves ahead of your cursor and an uncompressed voice master.">
+<meta property="og:title" content="DrRecord: free screen recorder for Windows">
+<meta property="og:description" content="Record once. Get a polished demo with a camera that follows your cursor, a clean voice and a finished frame.">
+<meta property="og:image" content="assets/icon-512.png">
+<link rel="icon" type="image/png" href="assets/icon-64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<header class="top wrap">
+  <a class="wordmark" href="#top"><img src="assets/icon-64.png" width="22" height="22" alt="">DrRecord</a>
+  <nav class="top-links" aria-label="Main">
+    <a class="link" href="https://github.com/FlinnZee/DrRecord">GitHub</a>
+    <a class="link" href="#app">The app</a>
+    <a class="link" href="#faq">Questions</a>
+    <a class="link" href="https://github.com/FlinnZee/DrRecord/releases/latest">Download</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero wrap" id="top">
+  <h1 class="hero-line">
+    <span class="hero-word" data-rise style="--i:0">Your</span>
+    <span class="sr-only">screen,</span>
+    <span class="strip shutter" aria-hidden="true">
+      <span class="strip-stage" data-ui>
+        <span class="screen">
+          <span class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-url">northwind-coffee.example/checkout</span></span>
+          <span class="shop">
+            <span class="shop-form">
+              <span class="shop-title">Checkout</span>
+              <span class="shop-label">Email</span>
+              <span class="shop-field">mira@studio.example</span>
+              <span class="shop-label">Card number</span>
+              <span class="shop-field">4242 4242 4242 4242</span>
+              <span class="shop-row">
+                <span><span class="shop-label">Expiry</span><span class="shop-field">08 / 29</span></span>
+                <span><span class="shop-label">CVC</span><span class="shop-field">123</span></span>
+              </span>
+              <span class="shop-pay">Pay $47.00</span>
+            </span>
+            <span class="shop-summary">
+              <span class="shop-title">Order summary</span>
+              <span class="shop-item"><span>Ethiopia Guji, 250 g × 2</span><span>$36.00</span></span>
+              <span class="shop-item"><span>Paper filters × 1</span><span>$6.00</span></span>
+              <span class="shop-item"><span>Subtotal</span><span>$42.00</span></span>
+              <span class="shop-item"><span>Shipping</span><span>$5.00</span></span>
+              <span class="shop-item shop-total"><span>Total</span><span>$47.00</span></span>
+            </span>
+          </span>
+          <span class="ripple"></span>
+          <svg class="pointer" viewBox="0 0 24 24" width="24" height="24"><path d="M3 2 L3 19 L8 14.5 L11.5 22 L14.5 20.6 L11 13.3 L17.5 13.3 Z" fill="#111" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg>
+        </span>
+      </span>
+    </span>
+    <span class="hero-word" data-rise style="--i:1">directed</span>
+  </h1>
+  <p class="hero-sub" data-rise style="--i:2">DrRecord is a free, open-source screen recorder for Windows. Move your pointer over this page: the camera holds still, then moves before you get there.</p>
+  <p class="hero-act" data-rise style="--i:3"><a class="button" href="https://github.com/FlinnZee/DrRecord/releases/latest">Download for Windows</a></p>
+</section>
+
+<section class="showcase wrap" id="files">
+  <h2 class="sr-only">Name a project and see what lands on disk</h2>
+  <div class="type-wrap" data-ui data-reveal>
+    <label class="sr-only" for="take-name">Project name</label>
+    <input id="take-name" class="type-line" type="text" value="Checkout flow demo" autocomplete="off" spellcheck="false" maxlength="60">
+    <span class="type-caret" aria-hidden="true"></span>
+  </div>
+  <div class="answer" data-ui data-reveal style="--i:1" aria-live="polite">
+    <p class="answer-head">On disk after one take and one export</p>
+    <ul class="files">
+      <li><b data-out="export">Checkout_flow_demo.mp4</b><span>Export · H.264 · 1920 × 1080 · 60 fps · AAC 256 kb/s</span></li>
+      <li><b>recording-1764243600000.mp4</b><span>The take · cursor left out, redrawn later</span></li>
+      <li class="is-new"><b>recording-1764243600000.audio.wav</b><span>Audio master · PCM 16-bit · stereo</span></li>
+      <li class="is-new"><b>recording-1764243600000.mic.wav</b><span>Raw microphone, exactly as your device sends it</span></li>
+      <li><b>recording-1764243600000.mp4.cursor.json</b><span>Cursor path, clicks and shapes</span></li>
+    </ul>
+  </div>
+  <div class="examples" data-reveal style="--i:2">
+    <button type="button" data-example="Pricing page walkthrough">Pricing page walkthrough</button>
+    <button type="button" data-example="Bug 1544 repro">Bug 1544 repro</button>
+    <button type="button" data-example="Onboarding tour v2">Onboarding tour v2</button>
+  </div>
+</section>
+
+<section class="features" id="features" aria-labelledby="features-title">
+  <h2 class="sr-only" id="features-title">What DrRecord does for you</h2>
+  <div class="band is-on wrap" data-reveal>
+    <div class="band-text"><h3 class="band-line">Keep your voice uncompressed.</h3>
+    <p class="band-more">Every take writes a 16-bit PCM master beside the video, at the take's sample rate (usually 48 kHz). AAC happens once, at 256 kb/s, when you export.</p></div>
+    <button class="switch" role="switch" aria-checked="true" aria-label="Lossless voice master" data-ui></button>
+  </div>
+  <div class="band is-on wrap" data-reveal>
+    <div class="band-text"><h3 class="band-line">Let the camera move before you do.</h3>
+    <p class="band-more">Automatic zooms plan 180 ms ahead of the pointer. While it stays in the centre half of the view, the camera holds perfectly still.</p></div>
+    <button class="switch" role="switch" aria-checked="true" aria-label="Look-ahead camera" data-ui></button>
+  </div>
+  <div class="band wrap" data-reveal>
+    <div class="band-text"><h3 class="band-line">Draw a clean cursor over every click.</h3>
+    <p class="band-more">The real cursor is left out of the capture and redrawn from its recorded path, crisp at 4× zoom, with click effects you choose.</p></div>
+    <button class="switch" role="switch" aria-checked="false" aria-label="Redrawn cursor" data-ui></button>
+  </div>
+  <div class="band wrap" data-reveal>
+    <div class="band-text"><h3 class="band-line">Send nothing about you to anyone.</h3>
+    <p class="band-more">0 analytics requests. The only network calls check GitHub for a new release and fetch the speech models you ask for.</p></div>
+    <button class="switch" role="switch" aria-checked="false" aria-label="No telemetry" data-ui></button>
+  </div>
+  <div class="band wrap" data-reveal>
+    <div class="band-text"><h3 class="band-line">Render preview and export on the GPU.</h3>
+    <p class="band-more">One Direct3D 11 compositor draws both, so what you scrub is what you ship. A CPU path takes over when the GPU cannot.</p></div>
+    <button class="switch" role="switch" aria-checked="false" aria-label="GPU rendering" data-ui></button>
+  </div>
+</section>
+
+<section class="inside wrap" id="app" aria-labelledby="inside-title">
+  <div class="inside-text" data-reveal>
+    <h2 class="inside-title" id="inside-title">Inside the editor</h2>
+    <p>Stop a take and it opens here: the stage in the middle, styling on the right, every zoom, cut and speed change on the timeline below. Dark or light, the same layout.</p>
+  </div>
+  <figure class="inside-main shot" data-reveal style="--i:1">
+    <img src="assets/editor-dark.jpg" width="2000" height="1250" alt="The DrRecord editor in its dark theme: the stage, the composition panel with backgrounds, and the timeline" loading="lazy">
+  </figure>
+  <figure class="inside-hud" data-reveal style="--i:2">
+    <img src="assets/hud.jpg" width="1280" height="180" alt="The recording bar: source, system audio, microphone, camera and the record button" loading="lazy">
+    <figcaption>The recording bar floats over your work and stays out of the capture.</figcaption>
+  </figure>
+  <figure class="inside-light shot" data-reveal style="--i:3">
+    <img src="assets/editor-light.jpg" width="2000" height="1250" alt="The same editor in its light theme" loading="lazy">
+    <figcaption>The light theme, for daylight edits.</figcaption>
+  </figure>
+</section>
+
+<section class="stats wrap" id="size">
+  <div class="stats-top" data-reveal>
+    <h2 class="stats-q" id="stats-title">How long do you record?</h2>
+    <div class="slider" data-ui>
+      <label for="minutes">Take length <output id="minutes-out" for="minutes">12 min</output></label>
+      <input id="minutes" type="range" min="1" max="180" step="1" value="12">
+    </div>
+  </div>
+  <div class="stats-bottom" data-reveal style="--i:1">
+    <p class="figure nums"><span id="figure">138</span><span class="unit" id="unit">MB</span></p>
+    <p class="figure-note">Uncompressed voice kept beside your take: 48,000 samples a second × 2 channels × 2 bytes. The raw microphone file adds its own share, depending on your device.</p>
+  </div>
+</section>
+
+<section class="faq wrap" id="faq">
+  <div class="faq-row" data-reveal><h2 class="faq-q faq-head">Questions</h2><div></div></div>
+  <div class="faq-row" data-reveal><h3 class="faq-q">Is DrRecord really free?</h3><p class="faq-a">Yes. It is MIT-licensed, with no account, no paid tier and no watermark. The full source is on GitHub.</p></div>
+  <div class="faq-row" data-reveal><h3 class="faq-q">Why does Windows warn me when I install it?</h3><p class="faq-a">The installer is not code-signed yet, so SmartScreen says "Windows protected your PC". Choose More info, then Run anyway. Only download it from the GitHub Releases page.</p></div>
+  <div class="faq-row" data-reveal><h3 class="faq-q">Which Windows versions does it run on?</h3><p class="faq-a">Windows 10 build 19041 or later, and Windows 11, on x64. 8 GB of memory is the minimum; 16 GB is recommended for 4K.</p></div>
+  <div class="faq-row" data-reveal><h3 class="faq-q">Is there a Linux version?</h3><p class="faq-a">Not yet. Linux is next. Capture, rendering and audio are already split by platform, so the port starts from working code.</p></div>
+  <div class="faq-row" data-reveal><h3 class="faq-q">Where do my recordings go?</h3><p class="faq-a">They stay on your computer, beside the project, with the audio masters next to the video. Nothing is uploaded.</p></div>
+  <div class="faq-row" data-reveal><h3 class="faq-q">How is it related to OpenScreen?</h3><p class="faq-a">DrRecord is built on OpenScreen's open-source code (MIT) and adds the look-ahead camera, uncompressed audio masters and a telemetry-free build. Its licence notices are kept in the repository.</p></div>
+</section>
+
+<section class="cta wrap" id="get" aria-labelledby="cta-title">
+  <h2 class="cta-line" id="cta-title" data-reveal>Direct your<br>next demo</h2>
+  <div class="cta-foot" data-reveal style="--i:1">
+    <p class="cta-sub">Free for Windows 10 and 11. Version 0.1, open source under the MIT License.</p>
+    <a class="button button-dark" href="https://github.com/FlinnZee/DrRecord/releases/latest">Download DrRecord</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot wrap">
+  <div class="foot-top">
+    <div class="foot-invite" data-reveal>
+      <h2 class="foot-line">Record something today</h2>
+      <a class="button button-dark" href="https://github.com/FlinnZee/DrRecord/releases/latest">Get the installer</a>
+    </div>
+    <ul class="foot-links" data-reveal style="--i:1">
+      <li><a class="link" href="https://github.com/FlinnZee/DrRecord">Source on GitHub</a></li>
+      <li><a class="link" href="https://github.com/FlinnZee/DrRecord/releases">All releases</a></li>
+      <li><a class="link" href="https://github.com/FlinnZee/DrRecord/issues/new">Report a bug</a></li>
+      <li><a class="link" href="https://github.com/FlinnZee/DrRecord/blob/main/LICENSE">MIT License</a></li>
+    </ul>
+  </div>
+  <div class="foot-legal">
+    <p>© 2026 dr.v0id (TK NiRMAL). Built on OpenScreen, MIT License.</p>
+    <p>Type: Archivo, SIL Open Font License.</p>
+  </div>
+  <p class="foot-mark" aria-hidden="true">DrRecord</p>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>
